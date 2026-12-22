@@ -2,7 +2,7 @@
 
 本仓库只是索引：按类别列出全部项目，点名字直接进对应仓库。这里不放代码，也不放除本文件之外的东西。
 
-**分类跳转：** [网络芯片](#网络芯片) · [安卓手机 App](#安卓手机-app) · [安卓手表 App](#安卓手表-app) · [其他项目](#其他项目) · [捐赠](#donate)
+**分类跳转：** [网络芯片](#网络芯片) · [安卓手机 App](#安卓手机-app) · [安卓手表 App](#安卓手表-app) · [静态编译工具](#静态编译工具) · [其他项目](#其他项目) · [捐赠](#donate)
 
 共 60 个项目。
 
@@ -76,33 +76,40 @@ Wear OS 手表端的应用与 Magisk / LSPosed 模块，多数在 OnePlus Watch 
 
 ---
 
+## 静态编译工具
+
+全静态编译的命令行小工具，丢进任何设备就能跑，不依赖目标机的 libc。除特别标注外均为四种架构：x64 / x86 / arm64 / armhf。
+
+| 项目 | 版本 | 构建目标 | 用途 |
+|---|---|---|---|
+| [busybox-static](https://github.com/ricklou2/busybox-static) | 1.38.0 | 八目标：Linux musl ×4 + Android NDK ×4 | 全套 Unix 工具 |
+| [btop-static](https://github.com/ricklou2/btop-static) | 1.4.1 | 四架构：x64 / x86 / arm64 / armhf | 资源监视器 |
+| [htop-static](https://github.com/ricklou2/htop-static) | 3.3.0 | 四架构 | 进程查看器 |
+| [fastfetch-static](https://github.com/ricklou2/fastfetch-static) | 2.57.1 | 四架构 | 系统信息展示 |
+| [nmap-static](https://github.com/ricklou2/nmap-static) | 7.95 | 四架构 | 端口与主机扫描 |
+| [tcpdump-static](https://github.com/ricklou2/tcpdump-static) | 4.99.5 | 四架构 | 抓包 |
+| [arp-scan-static](https://github.com/ricklou2/arp-scan-static) | 1.10.0 | 四架构 | 局域网 ARP 扫描 |
+| [nano-static](https://github.com/ricklou2/nano-static) | 8.7（ncurses 6.4） | 八目标 | 终端文本编辑器 |
+| [minicom-static](https://github.com/ricklou2/minicom-static) | 2.12-dev | 四架构 | 串口终端 |
+| [parted-static](https://github.com/ricklou2/parted-static) | 3.6 | 四架构 | 分区工具 |
+| [lshw-static](https://github.com/ricklou2/lshw-static) | B.02.20 | 四架构 | 硬件信息 |
+| [lspci-static](https://github.com/ricklou2/lspci-static) | pciutils 3.13.0 | 四架构 | PCI 设备列表 |
+| [lsusb-static](https://github.com/ricklou2/lsusb-static) | usbutils 017 + libusb 1.0.27 | 八目标 | USB 设备列表 |
+| [bfs-static](https://github.com/ricklou2/bfs-static) | 4.0.4 | 四架构 | 文件搜索 |
+| [highlight-static](https://github.com/ricklou2/highlight-static) | 3.43 | 四架构 | 源码语法高亮 |
+
+---
+
 ## 其他项目
 
-静态编译工具链、逆向与协议研究、素材样本。
+协议逆向、反编译研究、跨平台小工具与素材样本。
 
 | 项目 | 说明 |
 |---|---|
-| [busybox-static](https://github.com/ricklou2/busybox-static) | busybox 1.38.0 全静态，八个目标（Linux musl + Android NDK） |
-| [btop-static](https://github.com/ricklou2/btop-static) | btop 1.4.1 全静态，四种架构 |
-| [htop-static](https://github.com/ricklou2/htop-static) | htop 3.3.0 全静态，四种架构 |
-| [fastfetch-static](https://github.com/ricklou2/fastfetch-static) | fastfetch 2.57.1 全静态，四种架构 |
-| [nmap-static](https://github.com/ricklou2/nmap-static) | nmap 7.95 全静态，四种架构 |
-| [tcpdump-static](https://github.com/ricklou2/tcpdump-static) | tcpdump 4.99.5 全静态，四种架构 |
-| [arp-scan-static](https://github.com/ricklou2/arp-scan-static) | arp-scan 1.10.0 全静态，四种架构 |
-| [nano-static](https://github.com/ricklou2/nano-static) | nano 8.7（ncurses 6.4）全静态，八个目标 |
-| [minicom-static](https://github.com/ricklou2/minicom-static) | minicom 2.12-dev 全静态，四种架构 |
-| [parted-static](https://github.com/ricklou2/parted-static) | parted 3.6 全静态，四种架构 |
-| [lshw-static](https://github.com/ricklou2/lshw-static) | lshw B.02.20 全静态，四种架构 |
-| [lspci-static](https://github.com/ricklou2/lspci-static) | lspci（pciutils 3.13.0）全静态，四种架构 |
-| [lsusb-static](https://github.com/ricklou2/lsusb-static) | lsusb（usbutils 017 + libusb 1.0.27）全静态，八个目标 |
-| [bfs-static](https://github.com/ricklou2/bfs-static) | bfs 4.0.4 全静态，四种架构 |
-| [highlight-static](https://github.com/ricklou2/highlight-static) | highlight 3.43 全静态，四种架构 |
 | [xinyi-xy-la01-ble-protocol](https://github.com/ricklou2/xinyi-xy-la01-ble-protocol) | 信艺 XY-LA01 解码板（杰理方案）BLE 控制协议逆向 |
 | [xposed-edge-pro-8.0.1-decompiled](https://github.com/ricklou2/xposed-edge-pro-8.0.1-decompiled) | Xposed Edge Pro 8.0.1 反编译（jadx + apktool），仅供研究 |
 | [lywsd02mmc-read](https://github.com/ricklou2/lywsd02mmc-read) | 米家温湿度计 Pro（LYWSD02MMC）跨平台 BLE 读取，不走云端 |
 | [subtitle-samples](https://github.com/ricklou2/subtitle-samples) | SRT / LRC / ASS 字幕与歌词样本，用于测试解析与渲染 |
-
----
 
 ## Donate
 
