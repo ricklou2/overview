@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-This repository is an index only: all projects are listed by category below and each name links straight to its repository. No code lives here — only these README files.
+This repository is an index only: all projects are listed by category below and each name links straight to its repository. No code lives here — only these README files. English is the default entry point; 简体中文 and 繁體中文 editions are linked at the top.
 
 **Jump to:** [Network silicon](#network-silicon) · [Android phone apps](#android-phone-apps) · [Android watch apps](#android-watch-apps) · [Static CLI tools](#static-cli-tools) · [Other projects](#other-projects) · [Donate](#donate)
 
