@@ -49,7 +49,6 @@
 | [paint](https://github.com/ricklou2/paint) | Fossify 画板去广告定制版 |
 | [phone](https://github.com/ricklou2/phone) | Fossify 拨号去广告定制版，修拨号与键盘问题 |
 | [nfc-hce-uid-changer](https://github.com/ricklou2/nfc-hce-uid-changer) | 运行时不重启改 HCE UID（NCI CORE_SET_CONFIG），附完整 Java 源码 |
-| [mihome-ble-gatt-logger](https://github.com/ricklou2/mihome-ble-gatt-logger) | LSPosed 模块：记录米家 BLE GATT 通信与加解密（仅测试用） |
 
 ---
 
@@ -109,6 +108,7 @@ Wear OS 手表端的应用与 Magisk / LSPosed 模块，多数在 OnePlus Watch 
 | [lywsd02mmc-read](https://github.com/ricklou2/lywsd02mmc-read) | 米家温湿度计 Pro（LYWSD02MMC）跨平台 BLE 读取，不走云端 |
 | [logd-disable](https://github.com/ricklou2/logd-disable) | 通用 Magisk 模块，关闭 Android logd，设备无关 |
 | [disable-android-verify](https://github.com/ricklou2/disable-android-verify) | 关闭 Android 17 开发者校验，两个包名变体，仅测试用 |
+| [mihome-ble-gatt-logger](https://github.com/ricklou2/mihome-ble-gatt-logger) | LSPosed 模块：记录米家 BLE GATT 通信与加解密（仅测试用） |
 | [subtitle-samples](https://github.com/ricklou2/subtitle-samples) | SRT / LRC / ASS 字幕与歌词样本，用于测试解析与渲染 |
 
 ---
